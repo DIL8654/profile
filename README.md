@@ -7,7 +7,7 @@
 📍 Sandvika, Norway  
 📧 dilanka85@gmail.com  
 
-🔗 [LinkedIn](https://www.linkedin.com/) • ✍️ [Blog](https://dilankam.medium.com/) • ✍️ [Company]([https://dilankam.medium.com/](https://www.linkedin.com/company/onboarding-architecture)) 
+🔗 [LinkedIn](https://www.linkedin.com/) • ✍️ [Blog](https://dilankam.medium.com/) • 👨‍💻 [Company](https://www.linkedin.com/company/onboarding-architecture/]) 
 
 ---
 
